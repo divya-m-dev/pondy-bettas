@@ -1,29 +1,4 @@
 
-// const express = require("express");
-
-// const {
-//   getCategories,
-//   addCategory,
-//   updateCategory,
-//   deactivateCategory,
-// } = require("../controllers/categoryController");
-
-// const router = express.Router();
-
-// // Get all active categories
-// router.get("/", getCategories);
-
-// // Add a category
-// router.post("/", addCategory);
-
-// // Update a category
-// router.put("/:id", updateCategory);
-
-// // Deactivate a category
-// router.patch("/:id/deactivate", deactivateCategory);
-
-// module.exports = router;
-
 const express = require("express");
 
 const {
